@@ -118,5 +118,6 @@ my-portfolio/
 
 - **Location:** Kraburi, Ranong, Thailand
 - **Email:** [natthida45869@gmail.com](mailto:natthida45869@gmail.com)
+- **GitHub:** [github.com/ntd-079](https://github.com/ntd-079)
 - **LinkedIn:** [linkedin.com/in/natthida-kueaprajong-082a3b456](https://www.linkedin.com/in/natthida-kueaprajong-082a3b456/)
 - **Facebook:** [facebook.com/natthida.kueaprajong.2025](https://www.facebook.com/natthida.kueaprajong.2025?locale=th_TH)
