@@ -1,123 +1,123 @@
-# Natthida Kueaprajong — Personal Portfolio
+# Natthida Kueaprajong — เว็บไซต์พอร์ตโฟลิโอส่วนตัว
 
-Personal developer portfolio website of **Natthida Kueaprajong (Aunda)**, a 3rd-year Computer Engineering student at King Mongkut's Institute of Technology Ladkrabang (KMITL), Prince of Chumphon Campus.
+เว็บไซต์พอร์ตโฟลิโอส่วนตัวของ **ณัฐธิดา เกื้อประจง (อันดา)** นักศึกษาชั้นปีที่ 3 สาขาวิศวกรรมคอมพิวเตอร์ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง วิทยาเขตชุมพรเขตรอุดมศักดิ์
 
-Built with **Next.js 16**, **React 19**, **TypeScript**, and **Tailwind CSS** to showcase my full-stack web development projects, technical skills, and contact information.
-
----
-
-## Features
-
-- **Profile & Introduction Section:** Personal overview, profile photo preview, and quick actions to view resume or jump to projects.
-- **Featured Projects Showcase:** Project cards with screenshots, summaries, and technology tags for key full-stack applications.
-- **Tech & Tools Section:** Clean visual grid featuring 15 core technologies and tools with custom SVG icons.
-- **Responsive Navigation & Smooth Interactions:** Sticky navigation bar with active section tracking, scroll-reveal animations, and mobile-friendly layout.
-- **Contact Footer:** Direct links to email, phone, location, LinkedIn, and Facebook.
+พัฒนาด้วย **Next.js 16**, **React 19**, **TypeScript** และ **Tailwind CSS** สำหรับนำเสนอผลงานพัฒนาเว็บแบบ Full-Stack ทักษะทางเทคนิค และช่องทางการติดต่อ
 
 ---
 
-## Featured Projects
+## ฟีเจอร์หลัก
 
-1. **Project DormHub** — *Dormitory Comparison and Booking Platform (KMITL Prince of Chumphon)*  
-   Web application for discovering, comparing, and booking university dormitories with a landlord dashboard for managing listings, room availability, and booking requests.  
+- **ส่วนแนะนำตัวและโปรไฟล์:** แสดงข้อมูลแนะนำตัว รูปโปรไฟล์ และปุ่มลัดสำหรับดูเรซูเม่หรือเลื่อนไปยังส่วนผลงาน
+- **ส่วนแสดงผลงานเด่น (Featured Projects):** แสดงการ์ดโปรเจกพร้อมภาพตัวอย่าง คำอธิบายรายละเอียด และแท็กเทคโนโลยีที่ใช้
+- **ส่วนทักษะและเครื่องมือ (Tech & Tools):** แสดงรายการเทคโนโลยีและเครื่องมือ 15 รายการพร้อมไอคอน SVG
+- **แถบนำทางและแอนิเมชันลื่นไหล:** แถบเมนูแบบ Sticky ที่ติดตามตำแหน่งการเลื่อนหน้าจอ แอนิเมชันเมื่อเลื่อนหน้า (Scroll Reveal) และรองรับการแสดงผลทั้งบนเดสก์ท็อปและมือถือ
+- **ส่วนติดต่อท้ายเว็บ (Footer):** รวมข้อมูลที่อยู่ เบอร์โทร อีเมล พร้อมลิงก์ไปยัง GitHub, LinkedIn และ Facebook
+
+---
+
+## ผลงานเด่น
+
+1. **Project DormHub** — *แพลตฟอร์มเปรียบเทียบและจองหอพัก (สจล. วิทยาเขตชุมพรเขตรอุดมศักดิ์)*  
+   เว็บแอปพลิเคชันสำหรับค้นหา เปรียบเทียบ และจองหอพักใกล้มหาวิทยาลัย พร้อมแดชบอร์ดสำหรับเจ้าของหอพักในการจัดการประกาศ สถานะห้องว่าง และคำขอจอง  
    `HTML/CSS` `Next.js 14` `Node.js` `JavaScript` `PostgreSQL`
 
 2. **Project To-Do List**  
-   Full-stack task management web application supporting task creation, prioritization, due dates, daily completion tracking, task history, JWT authentication, and cloud database storage.  
+   เว็บแอปพลิเคชันจัดการรายการสิ่งที่ต้องทำแบบ Full-Stack รองรับการสร้างและจัดลำดับความสำคัญของงาน กำหนดวันครบกำหนด ติดตามความคืบหน้ารายวัน ดูประวัติงาน พร้อมระบบยืนยันตัวตนด้วย JWT และจัดเก็บข้อมูลบนคลาวด์  
    `HTML5` `CSS3` `JavaScript` `Tailwind CSS` `Node.js` `Express.js` `Supabase`
 
-3. **CE04 Cashflow** — *Class Fund Management Web App*  
-   Web application for tracking income/expenses with slip uploads, per-student payment tracking, Excel import/export, and automated payment sync via Google Forms.  
+3. **CE04 Cashflow** — *เว็บแอปพลิเคชันจัดการเงินกองกลางรุ่น*  
+   เว็บแอปพลิเคชันสำหรับบันทึกรายรับ-รายจ่ายพร้อมอัปโหลดสลิป ติดตามสถานะการชำระเงินรายบุคคล นำเข้า/ส่งออกไฟล์ Excel และซิงก์ข้อมูลการชำระเงินอัตโนมัติผ่าน Google Forms  
    `Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `Supabase (PostgreSQL & Storage)` `SheetJS (xlsx)` `Google Apps Script`
 
 ---
 
-## Tech Stack
+## เทคโนโลยีที่ใช้พัฒนา
 
 - **Framework:** [Next.js 16](https://nextjs.org/) (App Router & Turbopack)
 - **UI Library:** [React 19](https://react.dev/)
-- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **ภาษาที่ใช้:** [TypeScript](https://www.typescriptlang.org/)
 - **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
-- **Typography:** Chakra Petch, IBM Plex Sans Thai, JetBrains Mono (`next/font/google`)
-- **Linting:** ESLint (`eslint-config-next`)
+- **ฟอนต์:** Chakra Petch, IBM Plex Sans Thai, JetBrains Mono (`next/font/google`)
+- **ตรวจสอบโค้ด:** ESLint (`eslint-config-next`)
 
 ---
 
-## Project Structure
+## โครงสร้างโปรเจก
 
 ```text
 my-portfolio/
 ├── app/
-│   ├── globals.css          # Global styles and Tailwind theme tokens
-│   ├── layout.tsx           # Root layout, fonts, and metadata
-│   └── page.tsx             # Home page entry
+│   ├── globals.css          # สไตล์หลักและค่า Theme ของ Tailwind
+│   ├── layout.tsx           # Layout หลัก ฟอนต์ และ Metadata
+│   └── page.tsx             # หน้าแรกของเว็บไซต์
 ├── components/
-│   ├── Footer.tsx           # Contact info, social links, and useful links
-│   ├── HeroConsole.tsx      # Hero profile and introduction section
-│   ├── LoadingScreen.tsx    # Initial loading transition
-│   ├── Navbar.tsx           # Sticky navigation bar with scroll spy
-│   ├── PortfolioPage.tsx    # Main client page wrapper
-│   ├── ProjectsSection.tsx  # Featured projects grid
-│   ├── RetroModal.tsx       # Resume & project preview modal
-│   ├── ScrollReveal.tsx     # IntersectionObserver reveal animation
-│   └── SkillsSection.tsx    # Tech & Tools grid with custom SVG logos
+│   ├── Footer.tsx           # ส่วนท้ายเว็บ ข้อมูลติดต่อ และลิงก์โซเชียล
+│   ├── HeroConsole.tsx      # ส่วนแนะนำตัวและโปรไฟล์
+│   ├── LoadingScreen.tsx    # หน้าจอโหลดเริ่มต้น
+│   ├── Navbar.tsx           # แถบนำทางด้านบนพร้อมระบบติดตาม section
+│   ├── PortfolioPage.tsx    # คอมโพเนนต์หลักรวมทุกส่วนของหน้าเว็บ
+│   ├── ProjectsSection.tsx  # ส่วนแสดงการ์ดผลงานเด่น
+│   ├── RetroModal.tsx       # หน้าต่างป๊อปอัปแสดงเรซูเม่และรายละเอียดโปรเจก
+│   ├── ScrollReveal.tsx     # แอนิเมชันแสดงผลเมื่อเลื่อนหน้าจอ
+│   └── SkillsSection.tsx    # ส่วนแสดง Tech & Tools พร้อมไอคอน SVG
 ├── data/
-│   └── portfolio.ts         # Centralized profile, projects, skills, and contact data
+│   └── portfolio.ts         # ศูนย์รวมข้อมูลโปรไฟล์ ผลงาน ทักษะ และช่องทางติดต่อ
 ├── lib/
-│   └── sound.ts             # Subtle Web Audio UI feedback utility
+│   └── sound.ts             # ยูทิลิตีเสียงตอบรับการกดปุ่มด้วย Web Audio API
 ├── public/
-│   └── images/              # Profile photo, logo, and project screenshots
+│   └── images/              # รูปโปรไฟล์ โลโก้ และภาพตัวอย่างผลงาน
 ├── next.config.ts
 └── package.json
 ```
 
 ---
 
-## Getting Started
+## วิธีการติดตั้งและใช้งานในเครื่อง
 
-### Prerequisites
+### ความต้องการของระบบ
 
-- **Node.js** 20 or higher
+- **Node.js** เวอร์ชัน 20 ขึ้นไป
 - **npm**
 
-### Installation & Local Development
+### ขั้นตอนการรันโปรเจก
 
-1. Clone the repository:
+1. โคลน Repository:
 
    ```bash
    git clone https://github.com/ntd-079/natthida-portfolio.git
    cd natthida-portfolio
    ```
 
-2. Install dependencies:
+2. ติดตั้งแพ็กเกจทั้งหมด:
 
    ```bash
    npm install
    ```
 
-3. Run the development server:
+3. เริ่มรันเซิร์ฟเวอร์สำหรับพัฒนา:
 
    ```bash
    npm run dev
    ```
 
-4. Open [http://localhost:3002](http://localhost:3002) in your browser.
+4. เปิดเบราว์เซอร์ไปที่ [http://localhost:3002](http://localhost:3002)
 
-### Available Scripts
+### คำสั่งที่ใช้งานได้
 
-| Command | Description |
+| คำสั่ง | คำอธิบาย |
 | --- | --- |
-| `npm run dev` | Start the Next.js development server on port `3002` |
-| `npm run build` | Build the application for production |
-| `npm run start` | Start the production server on port `3002` |
-| `npm run lint` | Run ESLint checks across the project |
+| `npm run dev` | รันเซิร์ฟเวอร์สำหรับพัฒนาที่พอร์ต `3002` |
+| `npm run build` | สร้างไฟล์ Production Build |
+| `npm run start` | รันเซิร์ฟเวอร์โหมด Production ที่พอร์ต `3002` |
+| `npm run lint` | ตรวจสอบคุณภาพโค้ดด้วย ESLint |
 
 ---
 
-## Contact
+## ช่องทางการติดต่อ
 
-- **Location:** Kraburi, Ranong, Thailand
-- **Email:** [natthida45869@gmail.com](mailto:natthida45869@gmail.com)
+- **ที่อยู่:** Kraburi Ranong Thailand
+- **อีเมล:** [natthida45869@gmail.com](mailto:natthida45869@gmail.com)
 - **GitHub:** [github.com/ntd-079](https://github.com/ntd-079)
 - **LinkedIn:** [linkedin.com/in/natthida-kueaprajong-082a3b456](https://www.linkedin.com/in/natthida-kueaprajong-082a3b456/)
 - **Facebook:** [facebook.com/natthida.kueaprajong.2025](https://www.facebook.com/natthida.kueaprajong.2025?locale=th_TH)
