@@ -1,36 +1,122 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Natthida Kueaprajong — Personal Portfolio
+
+Personal developer portfolio website of **Natthida Kueaprajong (Aunda)**, a 3rd-year Computer Engineering student at King Mongkut's Institute of Technology Ladkrabang (KMITL), Prince of Chumphon Campus.
+
+Built with **Next.js 16**, **React 19**, **TypeScript**, and **Tailwind CSS** to showcase my full-stack web development projects, technical skills, and contact information.
+
+---
+
+## Features
+
+- **Profile & Introduction Section:** Personal overview, profile photo preview, and quick actions to view resume or jump to projects.
+- **Featured Projects Showcase:** Project cards with screenshots, summaries, and technology tags for key full-stack applications.
+- **Tech & Tools Section:** Clean visual grid featuring 15 core technologies and tools with custom SVG icons.
+- **Responsive Navigation & Smooth Interactions:** Sticky navigation bar with active section tracking, scroll-reveal animations, and mobile-friendly layout.
+- **Contact Footer:** Direct links to email, phone, location, LinkedIn, and Facebook.
+
+---
+
+## Featured Projects
+
+1. **Project DormHub** — *Dormitory Comparison and Booking Platform (KMITL Prince of Chumphon)*  
+   Web application for discovering, comparing, and booking university dormitories with a landlord dashboard for managing listings, room availability, and booking requests.  
+   `HTML/CSS` `Next.js 14` `Node.js` `JavaScript` `PostgreSQL`
+
+2. **Project To-Do List**  
+   Full-stack task management web application supporting task creation, prioritization, due dates, daily completion tracking, task history, JWT authentication, and cloud database storage.  
+   `HTML5` `CSS3` `JavaScript` `Tailwind CSS` `Node.js` `Express.js` `Supabase`
+
+3. **CE04 Cashflow** — *Class Fund Management Web App*  
+   Web application for tracking income/expenses with slip uploads, per-student payment tracking, Excel import/export, and automated payment sync via Google Forms.  
+   `Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `Supabase (PostgreSQL & Storage)` `SheetJS (xlsx)` `Google Apps Script`
+
+---
+
+## Tech Stack
+
+- **Framework:** [Next.js 16](https://nextjs.org/) (App Router & Turbopack)
+- **UI Library:** [React 19](https://react.dev/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **Typography:** Chakra Petch, IBM Plex Sans Thai, JetBrains Mono (`next/font/google`)
+- **Linting:** ESLint (`eslint-config-next`)
+
+---
+
+## Project Structure
+
+```text
+my-portfolio/
+├── app/
+│   ├── globals.css          # Global styles and Tailwind theme tokens
+│   ├── layout.tsx           # Root layout, fonts, and metadata
+│   └── page.tsx             # Home page entry
+├── components/
+│   ├── Footer.tsx           # Contact info, social links, and useful links
+│   ├── HeroConsole.tsx      # Hero profile and introduction section
+│   ├── LoadingScreen.tsx    # Initial loading transition
+│   ├── Navbar.tsx           # Sticky navigation bar with scroll spy
+│   ├── PortfolioPage.tsx    # Main client page wrapper
+│   ├── ProjectsSection.tsx  # Featured projects grid
+│   ├── RetroModal.tsx       # Resume & project preview modal
+│   ├── ScrollReveal.tsx     # IntersectionObserver reveal animation
+│   └── SkillsSection.tsx    # Tech & Tools grid with custom SVG logos
+├── data/
+│   └── portfolio.ts         # Centralized profile, projects, skills, and contact data
+├── lib/
+│   └── sound.ts             # Subtle Web Audio UI feedback utility
+├── public/
+│   └── images/              # Profile photo, logo, and project screenshots
+├── next.config.ts
+└── package.json
+```
+
+---
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Node.js** 20 or higher
+- **npm**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Installation & Local Development
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Clone the repository:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+   ```bash
+   git clone https://github.com/ntd-079/natthida-portfolio.git
+   cd natthida-portfolio
+   ```
 
-## Learn More
+2. Install dependencies:
 
-To learn more about Next.js, take a look at the following resources:
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. Run the development server:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+   ```bash
+   npm run dev
+   ```
 
-## Deploy on Vercel
+4. Open [http://localhost:3002](http://localhost:3002) in your browser.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Available Scripts
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Next.js development server on port `3002` |
+| `npm run build` | Build the application for production |
+| `npm run start` | Start the production server on port `3002` |
+| `npm run lint` | Run ESLint checks across the project |
+
+---
+
+## Contact
+
+- **Location:** Kraburi, Ranong, Thailand
+- **Email:** [natthida45869@gmail.com](mailto:natthida45869@gmail.com)
+- **LinkedIn:** [linkedin.com/in/natthida-kueaprajong-082a3b456](https://www.linkedin.com/in/natthida-kueaprajong-082a3b456/)
+- **Facebook:** [facebook.com/natthida.kueaprajong.2025](https://www.facebook.com/natthida.kueaprajong.2025?locale=th_TH)
