@@ -2,15 +2,14 @@
 
 import { ChangeEvent, useState } from "react";
 import { ScrollReveal } from "@/components/ScrollReveal";
-import { HERO_PROFILE } from "@/data/portfolio";
+import { HERO_PROFILE, RESUME_URL } from "@/data/portfolio";
 import { playBeep } from "@/lib/sound";
 
 interface HeroConsoleProps {
-  onOpenResume: () => void;
   ready?: boolean;
 }
 
-export function HeroConsole({ onOpenResume, ready = true }: HeroConsoleProps) {
+export function HeroConsole({ ready = true }: HeroConsoleProps) {
   const [photoSrc, setPhotoSrc] = useState(HERO_PROFILE.avatarSrc);
 
   function handlePhotoChange(e: ChangeEvent<HTMLInputElement>) {
@@ -130,13 +129,15 @@ export function HeroConsole({ onOpenResume, ready = true }: HeroConsoleProps) {
             </div>
 
             <div className="flex flex-wrap items-center gap-4">
-              <button
-                type="button"
-                onClick={onOpenResume}
+              <a
+                href={RESUME_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => playBeep(587, 0.07)}
                 className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 bg-light-primary text-light-on-primary border-2 border-deep-navy rounded-base font-headline text-label-md retro-btn cursor-pointer"
               >
                 DOWNLOAD RESUME ▶
-              </button>
+              </a>
 
               <a
                 href="#stages"

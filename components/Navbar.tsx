@@ -2,18 +2,14 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { NAV_ITEMS, type NavItem } from "@/data/portfolio";
+import { NAV_ITEMS, RESUME_URL, type NavItem } from "@/data/portfolio";
 import { playBeep } from "@/lib/sound";
-
-interface NavbarProps {
-  onOpenResume: () => void;
-}
 
 const SECTION_LINKS = NAV_ITEMS.filter(
   (item): item is NavItem & { href: string } => Boolean(item.href)
 );
 
-export function Navbar({ onOpenResume }: NavbarProps) {
+export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [activeHref, setActiveHref] = useState("#about");
 
@@ -118,14 +114,16 @@ export function Navbar({ onOpenResume }: NavbarProps) {
             }
 
             return (
-              <button
+              <a
                 key={item.label}
-                type="button"
-                onClick={onOpenResume}
+                href={RESUME_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => playBeep(587, 0.07)}
                 className="shrink-0 whitespace-nowrap px-3 sm:px-3.5 py-1.5 bg-pastel-green/80 hover:bg-golden-yellow/80 hover:-translate-y-0.5 hover:shadow-[2px_2px_0px_#2D4059] border-2 border-deep-navy rounded-base font-headline text-[11px] sm:text-label-md leading-4 text-deep-navy transition-all duration-200 ease-out cursor-pointer"
               >
                 {item.label}
-              </button>
+              </a>
             );
           })}
         </nav>

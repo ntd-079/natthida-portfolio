@@ -6,13 +6,10 @@ import {
   FOOTER_CONTACTS,
   FOOTER_SOCIALS,
   NAV_ITEMS,
+  RESUME_URL,
   type FooterSocialItem,
 } from "@/data/portfolio";
 import { playBeep } from "@/lib/sound";
-
-interface FooterProps {
-  onOpenResume: () => void;
-}
 
 function SocialIcon({ name }: { name: FooterSocialItem["name"] }) {
   if (name === "Facebook") {
@@ -38,7 +35,7 @@ function SocialIcon({ name }: { name: FooterSocialItem["name"] }) {
   );
 }
 
-export function Footer({ onOpenResume }: FooterProps) {
+export function Footer() {
   return (
     <footer id="contact" className="mt-auto w-full scroll-mt-20">
       {/* Stepped Pixel Grass Silhouette */}
@@ -160,16 +157,18 @@ export function Footer({ onOpenResume }: FooterProps) {
                         <span>{item.label}</span>
                       </a>
                     ) : (
-                      <button
-                        type="button"
-                        onClick={onOpenResume}
+                      <a
+                        href={RESUME_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() => playBeep(587, 0.07)}
                         className="inline-flex items-center gap-1.5 font-headline text-label-md text-cream-surface/90 hover:text-golden-yellow transition-colors cursor-pointer"
                       >
                         <span className="text-golden-yellow" aria-hidden="true">
                           ▸
                         </span>
                         <span>{item.label}</span>
-                      </button>
+                      </a>
                     )}
                   </li>
                 ))}

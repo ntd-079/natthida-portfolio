@@ -43,7 +43,10 @@ export interface ProjectItem {
   imageFit?: "cover" | "contain";
   imageBg?: string;
   tags: string[];
+  githubUrl: string;
 }
+
+export const RESUME_URL = "/images/resume.pdf";
 
 export interface SkillItem {
   id: TechIconId;
@@ -113,6 +116,7 @@ export const PROJECTS: ProjectItem[] = [
     imageFit: "contain",
     imageBg: "bg-[#F4F8FA]",
     tags: ["HTML/CSS", "Next.js 14", "Node.js", "JavaScript", "PostgreSQL"],
+    githubUrl: "https://github.com/ntd-079/dormhub-project",
   },
   {
     stage: "STAGE 1-2",
@@ -133,6 +137,7 @@ export const PROJECTS: ProjectItem[] = [
       "Express.js",
       "Supabase",
     ],
+    githubUrl: "https://github.com/ntd-079/todolist-project",
   },
   {
     stage: "STAGE 1-3",
@@ -153,6 +158,7 @@ export const PROJECTS: ProjectItem[] = [
       "SheetJS (xlsx)",
       "Google Apps Script",
     ],
+    githubUrl: "https://github.com/ntd-079/CE04-CashFlow",
   },
 ];
 
