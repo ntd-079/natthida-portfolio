@@ -91,41 +91,60 @@ export function HeroConsole({ ready = true }: HeroConsoleProps) {
             ready={ready}
             className="lg:col-span-8 flex flex-col gap-5"
           >
-            <div className="bg-pastel-green border-4 border-deep-navy rounded-lg p-6 retro-card-lift relative">
-              <div className="inline-flex items-center gap-2 px-3 py-1 bg-golden-yellow border-2 border-deep-navy rounded-sm mb-4" />
-
-              <h1 className="font-headline text-display-lg-mobile md:text-headline-lg text-deep-navy mb-4">
-                <span className="block">{HERO_PROFILE.headline}</span>
-                <span className="block">{HERO_PROFILE.headlineRole}</span>
-              </h1>
-
-              <p
-                className={`font-body text-body-lg text-deep-navy text-pretty ${
-                  HERO_PROFILE.introTh ? "mb-3" : ""
-                }`}
-              >
-                {HERO_PROFILE.introEn}
-                {!HERO_PROFILE.introTh && (
+            <div className="flex-1 bg-pastel-green border-4 border-deep-navy rounded-lg p-6 md:p-7 retro-card-lift relative flex flex-col justify-between gap-5">
+              <div className="flex flex-col gap-3.5">
+                <div className="inline-flex items-center gap-2 self-start px-3 py-1 bg-golden-yellow border-2 border-deep-navy rounded-sm">
                   <span
-                    className="inline-block ml-1 font-headline text-coral-red animate-rpg-blink"
+                    className="w-2 h-2 rounded-full bg-coral-red border border-deep-navy"
                     aria-hidden="true"
-                  >
-                    ▼
+                  />
+                  <span className="font-headline text-label-sm text-deep-navy">
+                    {HERO_PROFILE.badge}
                   </span>
-                )}
-              </p>
+                </div>
 
-              {HERO_PROFILE.introTh && (
-                <p className="font-body text-body-md text-deep-navy text-pretty">
-                  {HERO_PROFILE.introTh}
-                  <span
-                    className="inline-block ml-1 font-headline text-coral-red animate-rpg-blink"
-                    aria-hidden="true"
-                  >
-                    ▼
+                <h1 className="font-headline text-display-lg-mobile md:text-headline-lg text-deep-navy flex flex-col gap-1">
+                  <span>{HERO_PROFILE.headline}</span>
+                  <span className="text-light-primary">
+                    {HERO_PROFILE.headlineRole}
                   </span>
+                </h1>
+
+                <p className="font-body text-body-lg text-deep-navy/95 leading-relaxed max-w-[58ch] text-pretty">
+                  {HERO_PROFILE.introEn}
+                  {!HERO_PROFILE.introTh && (
+                    <span
+                      className="inline-block ml-1.5 font-headline text-coral-red animate-rpg-blink"
+                      aria-hidden="true"
+                    >
+                      ▼
+                    </span>
+                  )}
                 </p>
-              )}
+
+                {HERO_PROFILE.introTh && (
+                  <p className="font-body text-body-md text-deep-navy text-pretty">
+                    {HERO_PROFILE.introTh}
+                    <span
+                      className="inline-block ml-1.5 font-headline text-coral-red animate-rpg-blink"
+                      aria-hidden="true"
+                    >
+                      ▼
+                    </span>
+                  </p>
+                )}
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2 pt-4 border-t-2 border-deep-navy/15">
+                {HERO_PROFILE.highlights.map((item) => (
+                  <span
+                    key={item}
+                    className="px-2.5 py-1 bg-cream-surface border-2 border-deep-navy rounded-sm font-headline text-label-sm text-deep-navy"
+                  >
+                    {item}
+                  </span>
+                ))}
+              </div>
             </div>
 
             <div className="flex flex-wrap items-center gap-4">

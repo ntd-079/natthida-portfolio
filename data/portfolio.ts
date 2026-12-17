@@ -94,13 +94,15 @@ export const FOOTER_SOCIALS: FooterSocialItem[] = [
 
 export const HERO_PROFILE = {
   consoleLabel: "NATTHIDA KUEAPRAJONG",
+  badge: "ABOUT ME",
   avatarSrc: "/images/profile-aunda.jpg",
   avatarAlt: "Natthida Kueaprajong",
   headline: "HI, I'M AUNDA",
-  headlineRole: "WEB DEVELOPER!",
+  headlineRole: "Frontend Developer",
   introEn:
     "I am currently studying in my 3rd year at King Mongkut's Institute of Technology Ladkrabang, Chumphon Campus, majoring in Computer Engineering.",
   introTh: "",
+  highlights: ["Computer Engineering", "3rd Year Student", "KMITL Chumphon"],
 };
 
 export const PROJECTS: ProjectItem[] = [

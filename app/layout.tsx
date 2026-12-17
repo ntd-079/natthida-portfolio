@@ -27,7 +27,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "NATTHIDA.SITE — Retro Handheld Portfolio",
   description:
-    "Retro handheld game-inspired Web Developer portfolio by Natthida Kueaprajong.",
+    "Retro handheld game-inspired Frontend Developer portfolio by Natthida Kueaprajong.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
