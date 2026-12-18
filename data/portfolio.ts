@@ -46,7 +46,7 @@ export interface ProjectItem {
   githubUrl: string;
 }
 
-export const RESUME_URL = "/images/natthida-resume.pdf?v=2";
+export const RESUME_URL = "/images/natthida-resume.pdf?v=3";
 
 export interface SkillItem {
   id: TechIconId;
@@ -98,7 +98,7 @@ export const HERO_PROFILE = {
   avatarSrc: "/images/profile-aunda.jpg",
   avatarAlt: "Natthida Kueaprajong",
   headline: "HI, I'M AUNDA",
-  headlineRole: "Frontend Developer",
+  headlineRole: "Web Developer",
   introEn:
     "I am currently studying in my 3rd year at King Mongkut's Institute of Technology Ladkrabang, Chumphon Campus, majoring in Computer Engineering.",
   introTh: "",
