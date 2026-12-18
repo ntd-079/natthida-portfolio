@@ -46,7 +46,7 @@ export interface ProjectItem {
   githubUrl: string;
 }
 
-export const RESUME_URL = "/images/natthida-resume.pdf?v=3";
+export const RESUME_URL = "/images/natthida-resume.pdf?v=4";
 
 export interface SkillItem {
   id: TechIconId;

@@ -150,6 +150,7 @@ export function HeroConsole({ ready = true }: HeroConsoleProps) {
             <div className="flex flex-wrap items-center gap-4">
               <a
                 href={RESUME_URL}
+                download="natthida-resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => playBeep(587, 0.07)}
